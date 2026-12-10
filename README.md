@@ -63,7 +63,7 @@ forge test
 ```
 
 ## Security
-See [SECURITY.md](SECURITY.md). Report issues privately to statxqo@gmail.com.
+See [SECURITY.md](SECURITY.md). Report issues privately with "Report a vulnerability" on this repo's Security tab.
 
 ## License
 MIT
